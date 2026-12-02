@@ -105,11 +105,15 @@ def page(part, source, destination, cfg):
                           "Print the body in teal. The plate includes the slotted key, side-loading nut cradle, bearing lifter and countersunk insert."]
         lines += ["", link("Shared assembly guide", common) + " · " + link("Choose handles and caps", root / cfg["version_folder"] / "README.md"),
                   "", f'**OOMP ID**  \n`{part["id"]}`', "", link("Full part definition (YAML)", source / "working.yaml")]
+        supplier_readme = root / "source_file" / part["id"] / "readme.md"
+        if purchased and supplier_readme.is_file():
+            lines += ["", link("Original hardware record", supplier_readme)]
         lines += ["", link("Part folder", source) + " · " + link("OOBB navigation", root / "navigation_oobb")]
-        metadata = yaml.safe_dump(part, sort_keys=False, allow_unicode=True).rstrip()
-        fence = "`" * max([3] + [len(m.group()) + 1 for m in re.finditer(r"`+", metadata)])
-        lines += ["", "<details>", "<summary>Full part metadata</summary>", "", fence + "yaml",
-                  metadata, fence, "", "</details>"]
+        if not purchased:
+            metadata = yaml.safe_dump(part, sort_keys=False, allow_unicode=True).rstrip()
+            fence = "`" * max([3] + [len(m.group()) + 1 for m in re.finditer(r"`+", metadata)])
+            lines += ["", "<details>", "<summary>Full part metadata</summary>", "", fence + "yaml",
+                      metadata, fence, "", "</details>"]
         return "\n".join(lines)
     lines = [f'# {safe_text(title)}', '', NOTICE, '', '## Summary', '',
              summary, '', ORIGIN, '']
@@ -168,7 +172,16 @@ def navigation(root=ROOT):
             mesh = source / "3dpr.stl"
             if mesh.is_file():
                 mesh_copies[nav / leaf / mesh.name] = mesh
-        canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg))
+        canonical=source/'README.md';content=generated(canonical,page(part,source,canonical,cfg))
+        # Older builds seeded an unedited copy of the supplier README after the
+        # generated block. Keep the source available by link, but do not repeat
+        # that imported table. Any changed or handwritten notes are preserved.
+        supplier=root/'source_file'/part['id']/'readme.md'
+        if not part.get('oobb_details') and supplier.is_file():
+            before, after = content.split(END, 1)
+            if after.strip() == supplier.read_text(encoding='utf-8').strip():
+                content = before + END + '\n'
+        pages[canonical]=content
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError('A part taxonomy cannot also be a category')
     def collapse(child):
@@ -264,9 +277,9 @@ def sync_sources(root=ROOT, part_filter=''):
         for asset in data.get("file_copy", []):
             source = root / asset["file_source"]
             destination = target.parent / asset["file_destination"]
-            # Seed supplier notes once. Navigation owns the generated block,
-            # and users may add notes around it on subsequent builds.
-            if destination.name.lower() == "readme.md" and destination.exists():
+            # The catalogue links the original supplier README directly.
+            # Preserve any existing part README and its handwritten notes.
+            if destination.name.lower() == "readme.md":
                 continue
             if not destination.exists() or sha(source) != sha(destination):
                 shutil.copy2(source, destination)

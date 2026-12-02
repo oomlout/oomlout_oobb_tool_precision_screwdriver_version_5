@@ -97,6 +97,21 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(catalogue.sources(self.root),[])
         catalogue.navigation(self.root)
         self.assertIn('Purchased hardware',(self.root/'parts/sample_2/README.md').read_text())
+    def test_supplier_readme_migration_preserves_user_notes(self):
+        supplier=self.root/'source_file/sample_2/readme.md'
+        supplier.parent.mkdir(parents=True)
+        supplier.write_text('Imported supplier table\n',encoding='utf-8')
+        part=self.root/'parts/sample_2/working.yaml'
+        data=yaml.safe_load(part.read_text());data.pop('oobb_details')
+        part.write_text(yaml.safe_dump(data))
+        readme=part.with_name('README.md')
+        readme.write_text('Imported supplier table\n',encoding='utf-8')
+        catalogue.navigation(self.root)
+        self.assertNotIn('Imported supplier table',readme.read_text(encoding='utf-8'))
+        self.assertEqual(supplier.read_text(encoding='utf-8'),'Imported supplier table\n')
+        readme.write_text(readme.read_text(encoding='utf-8')+'\nImported supplier table\nMy fit note\n',encoding='utf-8')
+        catalogue.navigation(self.root)
+        self.assertIn('My fit note',readme.read_text(encoding='utf-8'))
     def test_ascii_and_binary_mesh_measurements_match(self):
         import trimesh
         from render_parts import dimensions
