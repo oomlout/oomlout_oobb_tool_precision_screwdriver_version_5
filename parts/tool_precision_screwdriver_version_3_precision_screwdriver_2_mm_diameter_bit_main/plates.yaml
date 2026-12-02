@@ -1,0 +1,61 @@
+project: Handle · 2 mm shaft
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 0c965257bb2bc670db3eb00e0aff274e2f9ded0e2af7939ca0eff89628d997f3
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: tool_precision_screwdriver_version_3_precision_screwdriver_2_mm_diameter_bit_main
+    name: Handle · 2 mm shaft
+    source_stls:
+    - parts/tool_precision_screwdriver_version_3_precision_screwdriver_2_mm_diameter_bit_main/3dpr.stl
+    source_sha256:
+    - c0e826f66456e888009bbbc04666554624d8b2b3239473387909516dca2fa912
+    objects:
+    - name: Handle
+      filament: 2
+    - name: Slotted lock key
+      filament: 2
+    - name: Nut cradle
+      filament: 2
+    - name: Bearing lifter
+      filament: 2
+    - name: Countersunk insert
+      filament: 2
+    printed_pieces: 5
+    notes: Print the handle and four fitting tools in teal.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/colours.3mf
+template_sha256: 09a913ea33b5b9c2e177ee62d294842e02b724ff1ee6723687d9e59c4b4db18c
+slice_validation:
+- file: working.3mf
+  sha256: 0c965257bb2bc670db3eb00e0aff274e2f9ded0e2af7939ca0eff89628d997f3
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 5
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3376203
+    warnings: ''

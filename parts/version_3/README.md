@@ -50,7 +50,37 @@ The 10 mm reduction comes from the taper between the 13 mm hex and the flare. Th
 
 ## Assembly
 
-[Five steps for every handle and cap](../../assembly/README.md) · [Assembly booklet (PDF)](../../assembly/assembly_instructions.pdf)
+[Hosted viewer](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [Assembly booklet (PDF)](../../assembly/assembly_instructions.pdf)
+
+### 1. Slide in the driver bit
+
+Feed the bit tip-first through the open bearing end. Slide it in until the hex shank seats and the tip projects from the nose.
+
+![Step 1](../../assembly/cards/step_01.png)
+
+### 2. Lock the bit
+
+Slide the lock key in behind the bit. Align its slot with the side hole, fit the side nut and tighten the M3 × 6 mm countersunk screw.
+
+![Step 2](../../assembly/cards/step_02.png)
+
+### 3. Load the cradle
+
+Slide the second M3 nut edge-first into the cradle, thread facing up. Push the cradle into the side slot until its curved face is flush.
+
+![Step 3](../../assembly/cards/step_03.png)
+
+### 4. Seat the bearing
+
+Seat the lifter in the handle. Place the 606 on its raised centre, then fit the insert into the bearing bore, countersink facing up.
+
+![Step 4](../../assembly/cards/step_04.png)
+
+### 5. Fit the cap
+
+Tighten the M3 × 16 mm screw into the captive nut. Check the outer ring spins, press the cap onto it, and spin again under light pressure.
+
+![Step 5](../../assembly/cards/step_05.png)
 
 
 ## Bench trial

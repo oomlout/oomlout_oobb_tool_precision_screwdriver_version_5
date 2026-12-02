@@ -231,6 +231,11 @@ def navigation(root=ROOT):
                 p.unlink()
         for p in sorted((x for x in nav.rglob('*') if x.is_dir()),key=lambda x:len(x.parts),reverse=True):
             if not any(p.iterdir()):p.rmdir()
+    main_index = root / 'output/main/plates.yaml'
+    if main_index.is_file():
+        sys.path.insert(0, str(ROOT / 'components/print_profiles'))
+        from print_project_readmes import update_print_links
+        update_print_links(root, [*root.glob('parts/*/plates.yaml'), main_index])
     return {'records':len(leaves),'navigation_files':sum(p.is_file() for p in nav.rglob('*'))}
 
 def sources(root=ROOT, part_filter=''):
@@ -274,7 +279,7 @@ def openscad():
     if not exe:raise FileNotFoundError('Set OPENSCAD_EXE or add OpenSCAD to PATH')
     return exe
 
-def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False):
+def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False, slice_profiles=False):
     root=ROOT
     os.chdir(root)
     if populate:
@@ -322,6 +327,8 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
     build_manual(root)
     navigation(root)
+    import working_3mf
+    working_3mf.main(filter=part_filter, slice_profiles=slice_profiles)
     return verify(root)
 
 def build_manual(root=ROOT):
@@ -419,8 +426,9 @@ def cli():
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
     parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--slice',action='store_true',help='Validate all delivered plates in Bambu Studio')
     a=parser.parse_args()
-    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
+    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate,a.slice)
     elif a.command=='docs':navigation()
     elif a.command=='verify':verify()
     else:

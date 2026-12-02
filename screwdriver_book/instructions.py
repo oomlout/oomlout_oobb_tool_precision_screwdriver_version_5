@@ -138,10 +138,7 @@ def publish(cfg):
         consumed.extend(step["add"])
         step["loose_parts"] = dict.fromkeys(step["add"], 1)
         steps.append(step)
-        views[step["key"]] = {
-            name: [distance * cfg["style"]["explosion_scale"] for distance in step["move"].get(name, [0, 0, 0])]
-            for name in consumed
-        }
+        views[step["key"]] = dict.fromkeys(consumed, [0, 0, 0])
         if "detail_from_z" in step:
             views[step["key"] + "_detail"] = views[step["key"]]
     if set(consumed) != set(parts):

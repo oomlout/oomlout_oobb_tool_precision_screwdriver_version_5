@@ -15,11 +15,19 @@ AI-generated CAD images and instructions. Errors possible.
 
 The dimensions and assembly clearances have been checked in CAD. The compact grip and the bearing press fit still need a physical trial.
 
+[Browse handles and caps](navigation_oobb/tool_precision_screwdriver/version_3/) · [CAD build and maintenance](CATALOGUE_BUILD.md) · [Archive](archive/README.md)
+
+<!-- oobb-print-projects:start -->
+## 3D Print
+
+The combined 3MFs and plate summary are in [`output/main/`](output/main/). Each design has its own printer files in `parts/<id>/`.
+<!-- oobb-print-projects:end -->
+
+## Assembly
+
 | Image | Version and description | Main README | HTML assembly instructions | PDF download |
 | --- | --- | --- | --- | --- |
-| [<img src="assembly/render/raw/book_cover.png" width="150" alt="Compact screwdriver">](parts/version_3/README.md) | [Version 3](parts/version_3/README.md) · 101.6 mm capped, waisted grip and Torx labels | [Design and print files](parts/version_3/README.md) | [Standalone viewer](assembly/assembly_instructions.html) | [Landscape A4 PDF](assembly/assembly_instructions.pdf) |
+| [<img src="assembly/render/raw/book_cover.png" width="150" alt="Compact screwdriver">](parts/version_3/README.md) | [Version 3](parts/version_3/README.md) · 101.6 mm capped, waisted grip and Torx labels | [Design and print files](parts/version_3/README.md) | [Hosted viewer](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) | [Landscape A4 PDF](assembly/assembly_instructions.pdf) |
 | [<img src="archive/v1-v2/assembly_version_2.png" width="150" alt="Version 2">](archive/v1-v2/VERSION_2_BUILD.md) | [Version 2](archive/v1-v2/VERSION_2_BUILD.md) · First 606 bearing assembly, 111.6 mm nose to palm | [Archived design](archive/v1-v2/VERSION_2_BUILD.md) | — | — |
 | [<img src="archive/v1-v2/parts/tool_precision_screwdriver_version_1_precision_screwdriver_3_5_mm_diameter_bit_main/3dpr_presentation.png" width="150" alt="Version 1">](archive/v1-v2/navigation_oobb/tool_precision_screwdriver/version_1/README.md) | [Version 1](archive/v1-v2/navigation_oobb/tool_precision_screwdriver/version_1/README.md) · Original plug-style topper and handle | [Archived design](archive/v1-v2/navigation_oobb/tool_precision_screwdriver/version_1/README.md) | — | — |
-
-[Browse handles and caps](navigation_oobb/tool_precision_screwdriver/version_3/) · [CAD build and maintenance](CATALOGUE_BUILD.md) · [Archive](archive/README.md)
 <!-- oobb-presentation:end -->

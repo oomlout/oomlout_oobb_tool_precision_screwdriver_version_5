@@ -88,3 +88,19 @@ type: github
 
 </details>
 <!-- oobb-presentation:end -->
+
+<!-- oobb-print-projects:start -->
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Handle · 3.75 mm shaft | 5 | Print the handle and four fitting tools in teal. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->

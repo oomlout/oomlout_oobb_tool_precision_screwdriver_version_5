@@ -212,7 +212,7 @@ def define_project():
     book["project_name"] = "oomlout_oobb_tool_precision_screwdriver_version_5"
     book["project_url"] = "https://github.com/oomlout/" + book["project_name"]
     book["viewer_layout"] = "a4-landscape-four-step"
-    book["viewer_start"] = "page-03"
+    book["viewer_start"] = "page-01"
     book["signature_pages"] = 4
     book["summary_step"] = True
     book["summary_view"] = "book_cover"

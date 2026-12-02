@@ -24,13 +24,14 @@ def page_plan(**kwargs):
     kwargs.setdefault("signature_pages", 4)
     kwargs.setdefault("summary_step", True)
     instruction_pages = math.ceil(kwargs["step_count"]/kwargs["steps_per_page"])
-    pages = [{"kind": "cover"}, {"kind": "details"}]
+    pages = [{"kind": "cover"}, {"kind": "details"}, {"kind": "parts"}]
     pages.extend({"kind": "instructions", "group": i} for i in range(instruction_pages))
     if kwargs["summary_step"]:
         pages.append({"kind": "summary", "number": kwargs["step_count"]+1})
-    padding = (-(len(pages)+2)) % kwargs["signature_pages"]
+    pages.extend([{"kind": "notes"}, {"kind": "sketches"}, {"kind": "notes"}])
+    padding = (-(len(pages)+1)) % kwargs["signature_pages"]
     pages.extend({"kind": "spacer"} for _ in range(padding))
-    pages.extend([{"kind": "parts"}, {"kind": "back"}])
+    pages.append({"kind": "back"})
     return pages
 
 
@@ -229,6 +230,8 @@ def publish(**kwargs):
             pdf.drawString(margin+4*mm, page_h-margin-11*mm, str(page["number"]))
             picture(book["summary_view"], 29*mm, 16*mm, page_w-58*mm, page_h-40*mm)
         elif kind == "parts":
+            pdf.setFont(mono_bold, 9)
+            pdf.drawString(margin, page_h-6*mm, "PARTS")
             for group_index, (group, title) in enumerate([
                 ("printed", book["summary_title"]),
                 ("hardware", book["hardware_title"]),
@@ -250,6 +253,18 @@ def publish(**kwargs):
                     name_top = top-18*mm
                     used = text(part["name"], x+2*mm, name_top, cell_w-4*mm, 8*mm, 7, medium)
                     part_url(part, x+2*mm, name_top-used-.65*mm-style["font_code_pt"]*.75)
+        elif kind in ("notes", "sketches", "spacer"):
+            title = "Sketches" if kind == "sketches" else "Build notes"
+            border(10*mm, 10*mm, page_w-20*mm, page_h-20*mm, main=False)
+            text(title, 20*mm, page_h-20*mm, 160*mm, 12*mm, 18, medium)
+            pdf.setStrokeColor(HexColor("#D9DEDD"))
+            pdf.setLineWidth(.35)
+            if kind != "sketches":
+                for line in range(8):
+                    y = page_h-(45+18*line)*mm
+                    pdf.line(20*mm, y, page_w-20*mm, y)
+            else:
+                pdf.roundRect(20*mm, 20*mm, page_w-40*mm, page_h-65*mm, 2*mm, fill=0, stroke=1)
         elif kind == "back":
             border(10*mm, 10*mm, page_w-20*mm, page_h-20*mm)
             logo(page_w/2-24*mm, page_h/2-24*mm, 48*mm, 48*mm)
@@ -271,7 +286,7 @@ def review_outputs(**kwargs):
     pdf = fitz.open(output/"assembly_instructions.pdf")
     assert len(pdf) == len(plan) and len(pdf) % data["book"]["signature_pages"] == 0
     assert [p["kind"] for p in plan[:2]] == ["cover", "details"]
-    assert plan[-2]["kind"] == "parts" and plan[-1]["kind"] == "back"
+    assert plan[2]["kind"] == "parts" and plan[-1]["kind"] == "back"
     card_w, card_h = panel_geometry(style)
     per_page = style["columns"]*style["rows"]
     all_instruction_text, thumbnails = "", []
@@ -283,8 +298,6 @@ def review_outputs(**kwargs):
         if spec["kind"] == "instructions":
             all_instruction_text += content
             assert "x1\n" not in content
-        if spec["kind"] == "spacer":
-            assert not content.strip() and not page.get_images() and not page.get_drawings()
         for block in page.get_text("dict")["blocks"]:
             for line in block.get("lines", []):
                 for span in line["spans"]:
@@ -333,14 +346,14 @@ def review_outputs(**kwargs):
         "paper_mm": style["page_mm"],
         "panels_per_instruction_page": per_page,
         "page_roles": [p["kind"] for p in plan],
-        "parts_summary_page": len(plan)-1,
+        "parts_summary_page": 3,
         "printed_parts_in_summary": data["printed_piece_count"],
         "hardware_items_in_summary": sum(part["quantity"] for part in data["summary_inventory"]["hardware"]),
         "summary_step": len(data["steps"])+1 if data["book"]["summary_step"] else None,
         "page_order": "Reader order; signature padded. Apply booklet imposition only at print time.",
         "physical_items": data["physical_item_count"],
         "quantity_audit": "Every physical item introduced once; singleton multipliers hidden; printed and hardware summary reconciled to production inventory; identical hardware roles combined",
-        "layout_checks": "Text fits; only black typography; compact URL code/prefix hierarchy; no instruction prose or arrows; blank spacer has no marks",
+        "layout_checks": "Text fits; only black typography; compact URL code/prefix hierarchy; no instruction prose or arrows; notes and sketch pages included before back cover",
         "physical_validation": "Not physically assembled or load tested",
         "pdf_sha256": hashlib.sha256((output/"assembly_instructions.pdf").read_bytes()).hexdigest(),
     }

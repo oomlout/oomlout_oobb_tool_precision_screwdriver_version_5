@@ -65,7 +65,7 @@ class CatalogueTests(unittest.TestCase):
         version = pages[self.root / config['version_folder'] / 'README.md']
         self.assertIn('assembly_instructions.html', pages[self.root / 'README.md'])
         for number, step in enumerate(config['steps'], 1):
-            self.assertNotIn(step['action'], version)
+            self.assertIn(step['action'], version)
             self.assertIn(step['action'], pages[self.root / 'assembly/README.md'])
     def test_missing_printable_geometry_is_an_error(self):
         with self.assertRaisesRegex(ValueError,'Missing production mesh'):catalogue.sources(self.root)
@@ -89,8 +89,8 @@ class CatalogueTests(unittest.TestCase):
         self.assertCountEqual(added, cfg['part_labels'])
         plan = page_plan(step_count=len(steps))
         self.assertEqual([page['kind'] for page in plan],
-                         ['cover', 'details', 'instructions', 'instructions', 'summary', 'spacer', 'parts', 'back'])
-        self.assertEqual(cfg['book']['viewer_start'], 'page-03')
+                         ['cover', 'details', 'parts', 'instructions', 'instructions', 'summary', 'notes', 'sketches', 'notes', 'spacer', 'spacer', 'back'])
+        self.assertEqual(cfg['book']['viewer_start'], 'page-01')
     def test_purchased_hardware_needs_no_invented_mesh(self):
         for source,part in catalogue.records(self.root):
             part.pop('oobb_details');(source/'working.yaml').write_text(yaml.safe_dump(part))

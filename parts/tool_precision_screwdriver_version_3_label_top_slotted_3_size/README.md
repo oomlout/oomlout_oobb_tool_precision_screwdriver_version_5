@@ -118,3 +118,19 @@ type: github
 
 </details>
 <!-- oobb-presentation:end -->
+
+<!-- oobb-print-projects:start -->
+## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Slotted 3 · colour-banded cap | 1 | Print face down; keep the colour bands and face marking aligned. |
+
+[Plate details (YAML)](plates.yaml)
+<!-- oobb-print-projects:end -->

@@ -1,0 +1,90 @@
+project: Slotted 1.8 · colour-banded cap
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: b5eed9bdbd469d4ecbea819ca86e2a6906df570f7bef05ae307e537063fd3257
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: tool_precision_screwdriver_version_3_label_top_slotted_1_8_size
+    name: Slotted 1.8 · colour-banded cap
+    source_stls:
+    - parts/tool_precision_screwdriver_version_3_label_top_slotted_1_8_size/3dpr_color_main.stl
+    - parts/tool_precision_screwdriver_version_3_label_top_slotted_1_8_size/3dpr_color_support.stl
+    source_sha256:
+    - 8508a3d77921bb52b0de03ac5062adc521840a87a19d727ab9aeb5045c0d5db4
+    - 3b63c617981d20ed5db65ff80ee497ad0ebf6a96868ce826afface25a5218848
+    objects:
+    - name: Slotted 1.8 · colour-banded cap
+      filament: 2
+      materials:
+      - name: Teal shell
+        filament: 2
+      - name: Drive - brown
+        filament: 4
+      - name: Teal shell
+        filament: 2
+      - name: Digit 1 - brown
+        filament: 4
+      - name: Teal shell
+        filament: 2
+      - name: Digit 8 - grey
+        filament: 10
+      - name: Teal skirt
+        filament: 2
+      - name: Black face marking
+        filament: 1
+    printed_pieces: 1
+    notes: Print face down; keep the colour bands and face marking aligned.
+    source_projects:
+    - path: parts/tool_precision_screwdriver_version_3_label_top_slotted_1_8_size/3dpr_banded.3mf
+      sha256: b9dffc29ddcd3cb7b2390958b50452e138a1eead9b41b67f744e72d493e0a267
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  - slot: 4
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#7B3F00'
+  - slot: 10
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#757575'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/colours.3mf
+template_sha256: 09a913ea33b5b9c2e177ee62d294842e02b724ff1ee6723687d9e59c4b4db18c
+slice_validation:
+- file: working.3mf
+  sha256: b5eed9bdbd469d4ecbea819ca86e2a6906df570f7bef05ae307e537063fd3257
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 9
+    filament_slots:
+    - 1
+    - 2
+    - 4
+    - 10
+    gcode_bytes: 1174663
+    warnings: ''

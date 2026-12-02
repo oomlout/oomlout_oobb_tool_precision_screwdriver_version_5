@@ -1,0 +1,90 @@
+project: Hex 4 · colour-banded cap
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 2650ccdb64bd00ac61f8aa5327df2d4e342340ee834b1389e3027a68ae16fcc2
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: tool_precision_screwdriver_version_3_label_top_hex_4_size
+    name: Hex 4 · colour-banded cap
+    source_stls:
+    - parts/tool_precision_screwdriver_version_3_label_top_hex_4_size/3dpr_color_main.stl
+    - parts/tool_precision_screwdriver_version_3_label_top_hex_4_size/3dpr_color_support.stl
+    source_sha256:
+    - abb4806c8869a3c97a318d793eb8814d3b52963788945568e00ba8572e2030af
+    - 98487c54eeb21eef8319495165a5124103c5eec7c16918fe3bbf7d7c95614221
+    objects:
+    - name: Hex 4 · colour-banded cap
+      filament: 2
+      materials:
+      - name: Teal shell
+        filament: 2
+      - name: Drive - green
+        filament: 3
+      - name: Teal shell
+        filament: 2
+      - name: Digit 4 - yellow
+        filament: 7
+      - name: Teal shell
+        filament: 2
+      - name: Digit 0 - black
+        filament: 1
+      - name: Teal skirt
+        filament: 2
+      - name: Black face marking
+        filament: 1
+    printed_pieces: 1
+    notes: Print face down; keep the colour bands and face marking aligned.
+    source_projects:
+    - path: parts/tool_precision_screwdriver_version_3_label_top_hex_4_size/3dpr_banded.3mf
+      sha256: f85bdff44f1275b67e6effbbd09e35a134ad9ab2c103d4cb269aef6256d18b55
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  - slot: 3
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#388E3C'
+  - slot: 7
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#FBC02D'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/colours.3mf
+template_sha256: 09a913ea33b5b9c2e177ee62d294842e02b724ff1ee6723687d9e59c4b4db18c
+slice_validation:
+- file: working.3mf
+  sha256: 2650ccdb64bd00ac61f8aa5327df2d4e342340ee834b1389e3027a68ae16fcc2
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 9
+    filament_slots:
+    - 1
+    - 2
+    - 3
+    - 7
+    gcode_bytes: 1155432
+    warnings: ''

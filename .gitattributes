@@ -33,3 +33,4 @@
 # Preserve retired production parts and sources exactly.
 /archive/v1-v2/parts/** -text -whitespace
 /archive/v1-v2/parts_source/** -text -whitespace
+*.3mf binary

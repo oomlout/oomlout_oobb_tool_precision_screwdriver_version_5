@@ -1,0 +1,31 @@
+name: Publish assembly viewer
+on:
+  push:
+    branches: [main]
+    paths: ['assembly/assembly_instructions.html', '.github/workflows/assembly-viewer.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Stage the standalone viewer
+        run: |
+          mkdir -p _assembly_site/assembly
+          cp assembly/assembly_instructions.html _assembly_site/assembly/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _assembly_site
+      - uses: actions/deploy-pages@v4
+        id: deploy
