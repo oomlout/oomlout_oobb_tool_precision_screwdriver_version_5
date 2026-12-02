@@ -277,9 +277,9 @@ def sync_sources(root=ROOT, part_filter=''):
         for asset in data.get("file_copy", []):
             source = root / asset["file_source"]
             destination = target.parent / asset["file_destination"]
-            # The catalogue links the original supplier README directly.
-            # Preserve any existing part README and its handwritten notes.
-            if destination.name.lower() == "readme.md":
+            # Purchased hardware links its original record directly. For
+            # printable parts, seed source notes only when no README exists.
+            if destination.name.lower() == "readme.md" and (not data.get('oobb_details') or destination.exists()):
                 continue
             if not destination.exists() or sha(source) != sha(destination):
                 shutil.copy2(source, destination)

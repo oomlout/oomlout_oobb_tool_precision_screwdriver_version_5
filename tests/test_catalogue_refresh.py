@@ -58,6 +58,18 @@ class CatalogueTests(unittest.TestCase):
         rows={p['id']:p for _,p in catalogue.records(self.root)}
         self.assertEqual(rows['sample_2']['oobb_details']['width'],99)
         self.assertEqual(rows['sample_10']['oobb_details']['width'],10)
+    def test_source_readmes_seed_printable_parts_without_overwriting_notes(self):
+        source=self.root/'parts_source/sample_2';source.mkdir(parents=True)
+        asset=self.root/'source_file/sample_2/readme.md';asset.parent.mkdir(parents=True)
+        asset.write_text('Source notes\n',encoding='utf-8')
+        definition=dict(id='sample_2',oobb_details=dict(width=2),file_copy=[dict(file_source='source_file/sample_2/readme.md',file_destination='README.md')])
+        (source/'working.yaml').write_text(yaml.safe_dump(definition),encoding='utf-8')
+        catalogue.sync_sources(self.root,'sample_2')
+        readme=self.root/'parts/sample_2/README.md'
+        self.assertEqual(readme.read_text(encoding='utf-8'),'Source notes\n')
+        readme.write_text('My notes\n',encoding='utf-8')
+        catalogue.sync_sources(self.root,'sample_2')
+        self.assertEqual(readme.read_text(encoding='utf-8'),'My notes\n')
     def test_version_index_and_numbered_assembly_regenerate_together(self):
         from screwdriver_book.readmes import version_pages
         config = catalogue.config()
