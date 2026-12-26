@@ -76,7 +76,8 @@ def main(**kwargs):
         relative = source.relative_to(ROOT).as_posix()
         if 'diameter_bit_main' in part:
             names = ['Handle', 'Slotted lock key', 'Nut cradle', 'Bearing lifter', 'Countersunk insert']
-            bodies = sorted(mesh.split(), key=lambda body: body.bounds[0,0])
+            from working_pieces import stations
+            bodies = stations(mesh)
             if len(bodies) != len(names): raise ValueError(f'Unexpected handle pieces: {folder}')
             name = f"Handle · {part['diameter_bit_main']} mm shaft"
             plates.append(SummaryPlate(part_id=folder.name, name=name, pieces=list(zip(names,bodies,strict=True)),

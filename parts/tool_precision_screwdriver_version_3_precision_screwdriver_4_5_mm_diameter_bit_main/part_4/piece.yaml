@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_4_5_mm_diameter_bit_main
+index: 4
+role: lifter
+name: Bearing lifter
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/9md9do_4
+  bip: https://oom.lt/bip/walk_public_dream_avoid_4
+  md5: https://oom.lt/md5/f695a1_4
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_4_5_mm_diameter_bit_main_4
+plate_sha256: 7b9d1c3b7574ef4dd8ad217d13aa51221c6bfaf90a6228aa490169d1c47442b9
+plate_origin_mm:
+- 42.0
+- 0.0
+- 0.0
+stl_sha256: e0658e71193148876c88d7be85f7c18b817702783b2c5612656dd2627e23921d

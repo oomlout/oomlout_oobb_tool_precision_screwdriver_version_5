@@ -22,7 +22,9 @@ def load(name,path):
 class CadContractTests(unittest.TestCase):
     def test_populate_declares_type_and_output_flags(self):
         writer=Mock()
-        helpers=SimpleNamespace(build_oomp_id=lambda item:'sample',write_extras=writer)
+        def taxonomy(item):
+            return "_".join(item[f"taxonomy_{n}"] for n in range(1,16) if item.get(f"taxonomy_{n}"))
+        helpers=SimpleNamespace(build_oomp_id=taxonomy,write_extras=writer)
         with patch.dict(sys.modules,{'oomp_populate_helper':helpers,'working_oomp_populate_extra_detail':SimpleNamespace(main=lambda **kwargs:None)}):
             populate=load('population_contract',PROJECT/'working_oomp_populate.py')
             populate.main()

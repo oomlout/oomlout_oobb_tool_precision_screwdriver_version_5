@@ -3,6 +3,8 @@
 
 One handle plate, one cap, one 100 mm quarter-inch bit, one 606 bearing (6 × 17 × 6 mm), two M3 nuts, and M3 × 6 mm and M3 × 16 mm countersunk screws.
 
+[Choose both print files](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [Print choices CSV](selection.csv)
+
 [Open the hosted viewer](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [Offline viewer](assembly_instructions.html) · [Download the landscape A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)
 
 ## Assembly

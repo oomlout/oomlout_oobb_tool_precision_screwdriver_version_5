@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_5_mm_diameter_bit_main
+index: 2
+role: key
+name: Slotted lock key
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/8nfpii_2
+  bip: https://oom.lt/bip/tank_riot_provide_october_2
+  md5: https://oom.lt/md5/ddb746_2
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_5_mm_diameter_bit_main_2
+plate_sha256: 5b83477850567771d930753a2e99e759e9d81851a0ca55da1c24fccc62d6d514
+plate_origin_mm:
+- 17.0
+- 0.0
+- 0.0
+stl_sha256: 98dcbabe433dce593bfea311f10ed76b4e0ea74507b9d4603cd1b867519902c1

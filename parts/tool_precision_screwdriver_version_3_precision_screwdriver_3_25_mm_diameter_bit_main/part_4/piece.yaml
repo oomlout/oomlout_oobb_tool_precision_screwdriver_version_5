@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_3_25_mm_diameter_bit_main
+index: 4
+role: lifter
+name: Bearing lifter
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/894pkf_4
+  bip: https://oom.lt/bip/squeeze_dolphin_bracket_useless_4
+  md5: https://oom.lt/md5/d38818_4
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_25_mm_diameter_bit_main_4
+plate_sha256: ce33a758d42abf7bcc7b76fb6b4fcb511156287317f1cab5a93adce05b887dc6
+plate_origin_mm:
+- 42.0
+- 0.0
+- 0.0
+stl_sha256: e0658e71193148876c88d7be85f7c18b817702783b2c5612656dd2627e23921d

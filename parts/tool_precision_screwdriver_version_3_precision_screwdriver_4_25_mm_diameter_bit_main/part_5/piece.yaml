@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_4_25_mm_diameter_bit_main
+index: 5
+role: insert
+name: Countersunk insert
+folder: part_5
+plate: 1
+links:
+  a: https://oom.lt/a/9xymsd_5
+  bip: https://oom.lt/bip/yard_regret_cliff_faculty_5
+  md5: https://oom.lt/md5/fed694_5
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_4_25_mm_diameter_bit_main_5
+plate_sha256: 98cbdb39199dcac3bf02f640c602936c07105797c0faca1a5b28776af824aa29
+plate_origin_mm:
+- 55.0
+- 0.0
+- 0.0
+stl_sha256: 344c8e2ef597bd177eedcc070f1bdbc0d454429cb7171d928a06d057dcabacf8

@@ -7,46 +7,30 @@ from oomp_populate_helper import build_oomp_id, write_extras
 
 
 def main(**kwargs):
+    kwargs.setdefault("details", Path("config/part_details"))
     extras = []
-
     version = "version_3"
-    options = []
-
-    # These are the round shaft diameters of the bits, in millimetres.
-    # All handles take the same quarter-inch hex shank.
-    for diameter in [2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75, 4, 4.25, 4.5, 4.75, 5]:
-        option = {}
-        option["oobb_name"] = "precision_screwdriver"
-        option["diameter_bit_main"] = diameter
-        option["radius_bit_main"] = diameter / 2
-        option["thickness"] = 91.5
-        option["extra"] = f"{diameter}_mm_diameter_bit_main"
-        option["taxonomy_4"] = option["extra"].replace(".", "_")
-        options.append(option)
-
-    # Keep the label text as strings so PH0, PH00 and PH000 stay distinct.
-    label_sizes = {}
-    label_sizes["hex"] = ["5", "4", "3.5", "3", "2.5", "2", "1.5", "0.9", "0.7", "1.3"]
-    label_sizes["slotted"] = ["0.8", "1", "1.2", "1.5", "1.8", "2", "2.5", "3", "4"]
-    label_sizes["phillips"] = ["0", "00", "000", "1", "2"]
-
-    label_sizes["torx"] = ["T2", "T3", "T4", "T5", "T6", "T7", "T8", "T9", "T10", "T15", "T20", "T25"]
-
     from screwdriver_book.bands import colour_bands
-    for shape, sizes in label_sizes.items():
-        for siz in sizes:
-            option = {}
-            option["oobb_name"] = "label_top"
-            option["shape"] = shape
-            option["siz"] = siz
-            option["colour_bands"] = colour_bands(shape, siz)
-            option["thickness"] = 11.25
-            option["extra"] = f"{shape}_shape_{siz}_size"
-            option["taxonomy_4"] = shape
-            option["taxonomy_5"] = f"{siz.lower()}_size".replace(".", "_")
-            options.append(option)
-
-    for option in options:
+    from working_pieces import specifications
+    for path in sorted(Path(kwargs["details"]).glob("*/working.yaml")):
+        record = yaml.safe_load(path.read_text(encoding="utf-8-sig"))
+        option = dict(oobb_name=record["oobb_name"])
+        if option["oobb_name"] == "precision_screwdriver":
+            diameter = record["diameter_bit_main"]
+            if type(diameter) not in (int,float) or not 2 <= diameter <= 5:
+                raise ValueError(f"Check the supported 2 to 5 mm shaft range in {path}")
+            option.update(diameter_bit_main=diameter, radius_bit_main=diameter/2, thickness=91.5,
+                          extra=f"{diameter}_mm_diameter_bit_main", printed_pieces=specifications())
+            option["taxonomy_4"] = option["extra"].replace(".", "_")
+        elif option["oobb_name"] == "label_top":
+            shape, siz = record["shape"], record["siz"]
+            if not isinstance(siz, str):
+                raise ValueError(f"Quote the size to preserve leading zeros in {path}")
+            option.update(shape=shape, siz=siz, colour_bands=colour_bands(shape, siz),
+                          thickness=11.25, extra=f"{shape}_shape_{siz}_size", taxonomy_4=shape,
+                          taxonomy_5=f"{siz.lower()}_size".replace(".", "_"))
+        else:
+            raise ValueError(f"Unknown part in {path}")
         name = option["oobb_name"]
         thickness = option["thickness"]
         extra = option.get("extra", "")
@@ -79,7 +63,12 @@ def main(**kwargs):
             p3["shape"] = option["shape"]
             p3["siz"] = option["siz"]
         option["oobb_details"] = p3
+        if build_oomp_id(option) != path.parent.name or path.parent.name != record["id"]:
+            raise ValueError(f"Taxonomy does not match {path}")
         extras.append(copy.deepcopy(option))
+
+    if not extras:
+        raise ValueError("No active design definitions")
 
     # Purchased hardware is shared by both revisions. Keep its supplier record,
     # drawings and diagrams with it when materializing a fresh parts directory.

@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_2_25_mm_diameter_bit_main
+index: 1
+role: body
+name: Handle body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/54s64a_1
+  bip: https://oom.lt/bip/logic_gossip_argue_giant_1
+  md5: https://oom.lt/md5/838c9c_1
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_25_mm_diameter_bit_main_1
+plate_sha256: a8597e1d360c1cf82e844ff82e5306c3582cc4f290ebea5dd35dbb1cf4ece8dd
+plate_origin_mm:
+- 0.0
+- 0.0
+- 0.0
+stl_sha256: ab6fffa094edac3987f6e900527dffd9c352092972cab50eb89c6c0cf2ce216b

@@ -165,8 +165,35 @@ def publish(cfg):
         stamp.write_text(signature)
     data = dict(configuration_title=cfg["version_title"], book=cfg["book"], style=cfg["style"],
                 parts=parts, printed_keys=printed, steps=steps, physical_item_count=len(parts), source_sha256=hashes)
+    publish_outputs(cfg=cfg,output=output,data=data)
+
+
+def publish_outputs(**kwargs):
+    """Refresh files from the established render set after a geometry and pose check."""
+    from working_printed_pieces import book_part
+    from oomp_labels import printed_codes
+    import working_pieces
+    import working_selection
+    output=kwargs["output"]
+    cfg=kwargs["cfg"]
+    data=kwargs["data"]
+    parts=data["parts"]
+    working_pieces.main(root=ROOT)
+    working_selection.main(root=ROOT)
+    base=cfg["book"]["project_url"]
+    rows=json.loads((ROOT/"parts"/cfg["example_id"]/"pieces.json").read_bytes())
+    for row in rows:
+        key=row["role"]
+        part=book_part(row,base)
+        part.update(name=cfg["part_labels"][key]["name"],direct_url=part["identity_source"])
+        parts[key]=part
+    cap=parts["cap"]
+    code=printed_codes(dict(id=cfg["example_cap"]))[0]
+    page=base+"/tree/main/parts/"+cfg["example_cap"]
+    cap.update(id=cfg["example_cap"],identity_source=page,direct_url=page,
+               md5_6_alpha=code,short_url="https://oom.lt/a/"+code)
     with (output / "parts.csv").open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["key","name","quantity","id","identity_source","md5","md5_6_alpha","short_url"])
+        writer = csv.DictWriter(f, extrasaction="ignore",lineterminator="\n",fieldnames=["key","name","quantity","id","identity_source","md5","md5_6_alpha","short_url","direct_url"])
         writer.writeheader()
         writer.writerows(parts.values())
     assembly_booklet.publish(output=output, data=data)

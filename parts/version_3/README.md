@@ -9,6 +9,8 @@ The handle is 91.5 mm from nose to rear face. The fitted cap adds 10.1 mm. The 1
 
 ## Choose the two print files
 
+[Match a shaft and cap](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [All print choices](../../assembly/selection.csv)
+
 Print one handle plate and one cap. Each handle plate contains the body, slotted key, side-loading nut cradle, bearing lifter and countersunk insert.
 
 Measure the round shaft immediately above the bit tip. The quarter-inch hex shank is common to every handle.

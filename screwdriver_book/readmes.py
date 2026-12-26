@@ -11,8 +11,10 @@ def version_pages(root, cfg, records):
     manual = cfg["assembly_folder"]
     photo = manual + "/render/raw/book_cover.png"
     hosted = "https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html"
+    selector = hosted.rsplit("/",1)[0]+"/choose.html"
     credits = " · ".join(f"[{name}]({url})" for name, url in cfg["credits"])
     lines = ["# " + cfg["title"], "", cfg["summary"] + " Each printable part includes STL and OpenSCAD files.",
+             "", f'[**Choose both print files**]({selector}) · [Open instructions]({hosted}) · [Download PDF](assembly/assembly_instructions.pdf) · [Offline HTML](assembly/assembly_instructions.html)',
              "", cfg["credit"] + " " + credits, "",
              f'[![Assembled teal precision driver with a banded cap]({photo})]({index})', "",
              f'[Choose a handle and cap]({index}#choose-the-two-print-files) · [Assembly instructions]({manual}/README.md)', "", ORIGIN, "", NOTICE, "",
@@ -31,6 +33,7 @@ def version_pages(root, cfg, records):
     lines = ["# " + cfg["version_title"], "", "[Project and previous versions](../../README.md)", "",
              "The handle is 91.5 mm from nose to rear face. The fitted cap adds 10.1 mm. The 10 mm and 13 mm spanner lands and the quarter-inch bit lock remain at their original positions.", "",
              "![Assembled driver](../../assembly/render/raw/book_cover.png)", "", "## Choose the two print files", "",
+             f"[Match a shaft and cap]({selector}) · [All print choices](../../assembly/selection.csv)", "",
              cfg["parts"], "", "Measure the round shaft immediately above the bit tip. The quarter-inch hex shank is common to every handle.", "",
              "**Handle shaft diameter (mm)**  "]
     lines.append(" · ".join(f'[{p["diameter_bit_main"]}](../{p["id"]}/)' for p in handles))
@@ -63,6 +66,7 @@ def version_pages(root, cfg, records):
               NOTICE, "", "[Editable drawing](../../working_scad_version_3.py) · [Part definitions and assembly sequence](../../working_oomp_populate.py) · [Build and verification](../../CATALOGUE_BUILD.md)"]
     shared = ["# Assemble the precision screwdriver", "",
               cfg["book"]["materials"], "",
+              f"[Choose both print files]({selector}) · [Print choices CSV](selection.csv)", "",
               f"[Open the hosted viewer]({hosted}) · [Offline viewer](assembly_instructions.html) · [Download the landscape A4 booklet](assembly_instructions.pdf) · [Parts list](parts.csv)", "",
               "## Assembly", ""]
     for number, step in enumerate(cfg["steps"], 1):

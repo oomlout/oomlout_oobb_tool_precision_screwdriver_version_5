@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_2_mm_diameter_bit_main
+index: 3
+role: cradle
+name: Side-loading nut cradle
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/3wd6zx_3
+  bip: https://oom.lt/bip/glue_hour_ten_divert_3
+  md5: https://oom.lt/md5/63edcb_3
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_mm_diameter_bit_main_3
+plate_sha256: c0e826f66456e888009bbbc04666554624d8b2b3239473387909516dca2fa912
+plate_origin_mm:
+- 28.0
+- 0.7556126117706299
+- 0.0
+stl_sha256: 0b9cdcb568d407375c5c19e44c9ac98a06465071f9ea3ae7b4ffb8a76200dbf4

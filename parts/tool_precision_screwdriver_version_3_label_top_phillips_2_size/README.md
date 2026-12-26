@@ -3,6 +3,8 @@
 
 A closed, marked palm cap with a 17.07 mm seat for the 606 bearing. Fits every version 3 shaft diameter.
 
+[Choose both print files](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [Assembly guide](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [PDF](../../assembly/assembly_instructions.pdf)
+
 ![CAD preview](3dpr_presentation.png)
 
 AI-generated images and instructions. Errors possible.

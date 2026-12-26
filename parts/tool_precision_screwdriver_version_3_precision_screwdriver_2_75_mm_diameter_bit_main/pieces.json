@@ -1,0 +1,107 @@
+[
+  {
+    "parent": "tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main",
+    "index": 1,
+    "role": "body",
+    "name": "Handle body",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/64nw5n_1",
+      "bip": "https://oom.lt/bip/other_sausage_gospel_unusual_1",
+      "md5": "https://oom.lt/md5/9d17f5_1",
+      "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main_1"
+    },
+    "plate_sha256": "8e2ece130c75dbd283dc047067000805369e93744f45f344bfd2bad07028bf88",
+    "plate_origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "stl_sha256": "b2c501f1e71c4398124ba203e0b18849ba6ba3e33f2ab69feabcb226106f2d9e"
+  },
+  {
+    "parent": "tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main",
+    "index": 2,
+    "role": "key",
+    "name": "Slotted lock key",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/64nw5n_2",
+      "bip": "https://oom.lt/bip/other_sausage_gospel_unusual_2",
+      "md5": "https://oom.lt/md5/9d17f5_2",
+      "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main_2"
+    },
+    "plate_sha256": "8e2ece130c75dbd283dc047067000805369e93744f45f344bfd2bad07028bf88",
+    "plate_origin_mm": [
+      17.0,
+      0.0,
+      0.0
+    ],
+    "stl_sha256": "98dcbabe433dce593bfea311f10ed76b4e0ea74507b9d4603cd1b867519902c1"
+  },
+  {
+    "parent": "tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main",
+    "index": 3,
+    "role": "cradle",
+    "name": "Side-loading nut cradle",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/64nw5n_3",
+      "bip": "https://oom.lt/bip/other_sausage_gospel_unusual_3",
+      "md5": "https://oom.lt/md5/9d17f5_3",
+      "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main_3"
+    },
+    "plate_sha256": "8e2ece130c75dbd283dc047067000805369e93744f45f344bfd2bad07028bf88",
+    "plate_origin_mm": [
+      28.0,
+      0.7556126117706299,
+      0.0
+    ],
+    "stl_sha256": "0b9cdcb568d407375c5c19e44c9ac98a06465071f9ea3ae7b4ffb8a76200dbf4"
+  },
+  {
+    "parent": "tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main",
+    "index": 4,
+    "role": "lifter",
+    "name": "Bearing lifter",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/64nw5n_4",
+      "bip": "https://oom.lt/bip/other_sausage_gospel_unusual_4",
+      "md5": "https://oom.lt/md5/9d17f5_4",
+      "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main_4"
+    },
+    "plate_sha256": "8e2ece130c75dbd283dc047067000805369e93744f45f344bfd2bad07028bf88",
+    "plate_origin_mm": [
+      42.0,
+      0.0,
+      0.0
+    ],
+    "stl_sha256": "e0658e71193148876c88d7be85f7c18b817702783b2c5612656dd2627e23921d"
+  },
+  {
+    "parent": "tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main",
+    "index": 5,
+    "role": "insert",
+    "name": "Countersunk insert",
+    "folder": "part_5",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/64nw5n_5",
+      "bip": "https://oom.lt/bip/other_sausage_gospel_unusual_5",
+      "md5": "https://oom.lt/md5/9d17f5_5",
+      "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_75_mm_diameter_bit_main_5"
+    },
+    "plate_sha256": "8e2ece130c75dbd283dc047067000805369e93744f45f344bfd2bad07028bf88",
+    "plate_origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "stl_sha256": "344c8e2ef597bd177eedcc070f1bdbc0d454429cb7171d928a06d057dcabacf8"
+  }
+]

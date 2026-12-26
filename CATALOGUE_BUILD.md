@@ -2,9 +2,15 @@
 
 The version 3 catalogue has one handle plate per round bit shaft diameter and one cap per drive and size. Purchased hardware has its own record. The retired [catalogues, drawings and source YAMLs](archive/README.md) are outside the active scanners.
 
+## Pick a print pair
+
+[Choose the handle and cap online](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) or use the [print matrix](assembly/selection.csv). Each cap fits the shared 606 outer ring in CAD. The drive marking identifies the bit independently of its measured round shaft. The example uses a 100 mm long quarter-inch hex T5 with a 3.5 mm round shaft. Verify the actual bit, grip and bearing fit on a trial print.
+
+The handle plate has five stable indices in left-to-right order. Use the body, key, cradle, lifter and insert from the same plate. The thumbnail for each role comes from the illustrated 3.5 mm example. Each individual STL is centred from its own production plate. Its SCAD file loads the adjacent STL. Edit the parent drawing to change its shape. Use direct links while indexed redirects await a refresh.
+
 ## Rebuild
 
-Install the OOBB and OOMP version 5 Python libraries used by this project, OpenSCAD, Blender, and the packages in `requirements-catalogue.txt`. Use `OPENSCAD_EXE` or `BLENDER_EXE` when needed.
+Run `python action_make_all.py` for a populated build or use the explicit commands below. Install the OOBB and OOMP version 5 Python libraries used by this project, OpenSCAD, Blender, and the packages in `requirements-catalogue.txt`. Use `OPENSCAD_EXE` or `BLENDER_EXE` when needed.
 
 ```powershell
 python catalogue.py build --populate --workers 4 --slice
@@ -19,9 +25,10 @@ For a single variant, use e.g. `python catalogue.py build --filter version_3_lab
 ## Edit the design or instructions
 
 - [Drawing routines](working_scad_version_3.py) use the existing multiline `p3` style. Grip stations and wrench lands are in `draw_handle_body_version_3`. The cap socket uses a 0.07 mm allowance on **diameter**.
-- [Populate definitions](working_oomp_populate.py) own the diameters, style–size pairs, project description, source credits, design study, version rows, book style, inventory and numbered assembly sequence. Run with `--populate` after changing these.
+- [Individual YAML definitions](config/part_details/) hold the shaft diameters and drive sizes. Keep sizes as quoted strings. [Populate](working_oomp_populate.py) checks their full IDs and owns the shared assembly sequence. Run with `--populate` after changing these.
+- Run `python action_generate_readmes.py` to republish the guide, indexed pieces and selection files with unchanged CAD and assembly poses. The HTML includes the exact assembly PDF, inventory and selection CSV. Use `python presentation/scripts/lib/verify_offline.py assembly/assembly_instructions.html assembly/assembly_instructions.pdf assembly/parts.csv assembly/selection.csv` with Playwright Chromium to check them.
 - [Colour separations](screwdriver_book/bands.py) use a local copy of the [OOMP Band 5 definitions](source_file/oomp_drive_type_colours.yaml) from `oomp_hardware_color_code/source_files/band_definition_band_5/working.yaml`. The 3MF writer splits the production cap at printable layer heights and preserves the registered face inlay.
-- [README generation](screwdriver_book/readmes.py) links every active part to the [communal assembly guide](assembly/README.md). Five operations in populate supply the shared Markdown, the landscape A4 booklet and HTML viewer. The viewer opens on the cover; Parts is page 3 and steps 1–4 begin on page 4. Cumulative views show the assembly as each part is added, followed by the completed build, notes and sketch pages. The images use the production cap’s 3MF material assignments. The version README contains the print selector, colour key and design study.
+- [README generation](screwdriver_book/readmes.py) links every active part to the [communal assembly guide](assembly/README.md). Five operations in populate supply the shared Markdown, the landscape A4 booklet and HTML viewer. The viewer opens on the cover. Parts is page 3 and steps 1–4 begin on page 4. Cumulative views show the assembly as each part is added, followed by the completed build, notes and sketch pages. The images use the production cap’s 3MF material assignments. The version README contains the print selector, colour key and design study.
 - The studio and face renders reside in the canonical part folders. The shared illustrations, PDF, viewer, hardware inventory and source hashes live under [assembly](assembly/). Hardware codes identify specifications; redirect registration and website publication are separate operations.
 - [OOBB README guidelines](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/README_GUIDELINES.md) · [Assembly instructions guide](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/ASSEMBLY_INSTRUCTIONS_GUIDE.md)
 

@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main
+index: 1
+role: body
+name: Handle body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/6e6v3i_1
+  bip: https://oom.lt/bip/physical_acid_toilet_cube_1
+  md5: https://oom.lt/md5/a3e03f_1
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_1
+plate_sha256: 76c1c4a1f74c46fe5b63835c379b74d3300448afadf7bbc4d4f5570b337990a3
+plate_origin_mm:
+- 0.0
+- 0.0
+- 0.0
+stl_sha256: 25b731c3a5ec88d12c22c432c95383c04f753e810e8c48ab46c616b8bfa97c72

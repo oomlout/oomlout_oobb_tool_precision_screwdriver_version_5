@@ -3,6 +3,8 @@
 
 A printable, bearing-capped handle for long quarter-inch hex bits. Choose the handle by the round shaft diameter and the cap by the drive marking. Each printable part includes STL and OpenSCAD files.
 
+[**Choose both print files**](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [Open instructions](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [Download PDF](assembly/assembly_instructions.pdf) · [Offline HTML](assembly/assembly_instructions.html)
+
 The Oomlout precision screwdriver is the starting design. Wera Kraftform Micro and the iFixit Precision Bit Driver informed the fingertip waist and grip texture. [Original screwdriver by Oomlout](https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver) · [Oomlout](https://github.com/oomlout)
 
 [![Assembled teal precision driver with a banded cap](assembly/render/raw/book_cover.png)](parts/version_3/README.md)

@@ -16,6 +16,32 @@ oobb_details:
   thickness: 91.5
   width: 1
 oobb_name: precision_screwdriver
+printed_pieces:
+- height_mm: 91.5
+  index: 1
+  name: Handle body
+  role: body
+  x_mm: 0
+- height_mm: 3
+  index: 2
+  name: Slotted lock key
+  role: key
+  x_mm: 17
+- height_mm: 7.2
+  index: 3
+  name: Side-loading nut cradle
+  role: cradle
+  x_mm: 28
+- height_mm: 2.9
+  index: 4
+  name: Bearing lifter
+  role: lifter
+  x_mm: 42
+- height_mm: 6.75
+  index: 5
+  name: Countersunk insert
+  role: insert
+  x_mm: 55
 project_name: oomlout_oobb_tool_precision_screwdriver
 radius_bit_main: 1.625
 size: oomlout

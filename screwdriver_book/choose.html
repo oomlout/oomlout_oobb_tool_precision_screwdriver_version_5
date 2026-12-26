@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose print files · OOBB precision screwdriver</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f3;color:#15282a;font:16px/1.55 system-ui,sans-serif}
+main{width:min(970px,94%);margin:36px auto}header{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid;padding-bottom:15px;gap:15px}
+strong{border-left:14px solid #00b1b7;padding-left:10px;letter-spacing:.07em;font-size:14px}
+h1{font-size:clamp(30px,5vw,49px);line-height:1.1;letter-spacing:-.045em;margin:32px 0 12px}p{max-width:74ch}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}article{background:white;padding:clamp(16px,3vw,34px);border-top:6px solid #00b1b7;display:flex;flex-direction:column;min-width:0}
+article+article{border-color:#fec601}h2{font-size:23px;margin:0}label{display:block;font-weight:650;margin:18px 0 6px}
+select,.button{display:block;padding:12px;border-radius:5px;font:inherit;width:100%}select{border:1px solid #798a8c;color:inherit;background:white}
+a{color:#005e63;text-underline-offset:3px}.button{background:#063f44;color:white;text-decoration:none;text-align:center;font-weight:650;margin:auto 0 12px}
+.button:hover{background:#006971}small{display:block;margin:12px 0 24px;color:#405254;font-size:.95rem}
+footer{border-top:1px solid #879598;margin-top:24px;padding:16px 0;font-size:14px} @media(max-width:650px){section{grid-template-columns:1fr}main{margin:18px auto}header{flex-wrap:wrap}}
+</style>
+<main>
+<header><strong>OOBB &nbsp; / &nbsp; 03</strong><a href="assembly_instructions.html">Assembly guide ↗</a></header>
+<h1>Choose your screwdriver</h1>
+<p>Use a long quarter-inch hex bit. Measure its round shaft just above the tip, then read the drive marking. The example uses a 100 mm T5 bit with a 3.5 mm shaft.</p>
+<section>
+<article><h2>01 &nbsp; Handle plate</h2>
+<label for="shaft">Round shaft diameter</label><select id="shaft"></select>
+<small>Print the five teal pieces together. Keep the lock key, nut cradle, bearing lifter and insert with the body.</small>
+<a id="handle" class="button"></a><a id="pieces">View the five individual parts ↗</a></article>
+<article><h2>02 &nbsp; Bearing cap</h2>
+<label for="mark">Drive and size</label><select id="mark"></select>
+<small id="colours" aria-live="polite"></small><a id="cap" class="button"></a><a id="layers">View registered colour layers ↗</a></article>
+</section>
+<p><b>For the bench</b> &nbsp; One 606 bearing, two M3 nuts and two countersunk M3 screws, 6 mm and 16 mm long. Check your shaft, shank length and bearing fit before use.</p>
+<footer>Every cap uses the same bearing seat. The marking identifies your bit. Availability and physical fit of individual bits are unverified. <a href="https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5">Project files</a></footer>
+</main>
+<script>
+const data=__CATALOGUE__, field=id=>document.getElementById(id);
+function populate(id,items,example,label){
+ const list=field(id);
+ items.forEach((item,i)=>list.add(new Option(label(item),i,false,item.id===example)));
+ list.addEventListener("change",update);
+}
+function update(){
+ const h=data.handles[field("shaft").value], c=data.caps[field("mark").value];
+ field("handle").href=h.project;field("pieces").href=h.page;
+ field("handle").textContent=h.shaft+" mm handle · 3MF ↓";
+ field("cap").href=c.project;field("layers").href=c.page;
+ field("cap").textContent=c.drive+" "+c.size+" cap · 3MF ↓";
+ field("colours").textContent="Print face down. Keep the colour layers aligned. Filaments for this marking include "+c.filament.join(", ")+".";
+}
+populate("shaft",data.handles,data.example,h=>h.shaft+" mm");
+populate("mark",data.caps,data.cap,c=>c.drive+" "+c.size);
+update();
+</script></html>

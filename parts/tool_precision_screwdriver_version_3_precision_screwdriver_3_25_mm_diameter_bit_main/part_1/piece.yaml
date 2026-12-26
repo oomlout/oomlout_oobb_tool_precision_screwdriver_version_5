@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_3_25_mm_diameter_bit_main
+index: 1
+role: body
+name: Handle body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/894pkf_1
+  bip: https://oom.lt/bip/squeeze_dolphin_bracket_useless_1
+  md5: https://oom.lt/md5/d38818_1
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_25_mm_diameter_bit_main_1
+plate_sha256: ce33a758d42abf7bcc7b76fb6b4fcb511156287317f1cab5a93adce05b887dc6
+plate_origin_mm:
+- 0.0
+- 0.0
+- 0.0
+stl_sha256: 1385780cd73911d87b51ae952c0ad2310fff2c021e819266f9010698e136e722

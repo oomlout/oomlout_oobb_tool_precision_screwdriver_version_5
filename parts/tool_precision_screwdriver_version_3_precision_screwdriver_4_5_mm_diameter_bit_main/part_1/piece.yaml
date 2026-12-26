@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_4_5_mm_diameter_bit_main
+index: 1
+role: body
+name: Handle body
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9md9do_1
+  bip: https://oom.lt/bip/walk_public_dream_avoid_1
+  md5: https://oom.lt/md5/f695a1_1
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_4_5_mm_diameter_bit_main_1
+plate_sha256: 7b9d1c3b7574ef4dd8ad217d13aa51221c6bfaf90a6228aa490169d1c47442b9
+plate_origin_mm:
+- 0.0
+- 0.0
+- 0.0
+stl_sha256: 53d4336cc67ddd1dacab4fc31da4e764e3179baca6e1b6cc6d6497e07d7cacb6

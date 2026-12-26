@@ -1,0 +1,17 @@
+parent: tool_precision_screwdriver_version_3_precision_screwdriver_2_mm_diameter_bit_main
+index: 5
+role: insert
+name: Countersunk insert
+folder: part_5
+plate: 1
+links:
+  a: https://oom.lt/a/3wd6zx_5
+  bip: https://oom.lt/bip/glue_hour_ten_divert_5
+  md5: https://oom.lt/md5/63edcb_5
+  oomp: https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_2_mm_diameter_bit_main_5
+plate_sha256: c0e826f66456e888009bbbc04666554624d8b2b3239473387909516dca2fa912
+plate_origin_mm:
+- 55.0
+- 0.0
+- 0.0
+stl_sha256: 344c8e2ef597bd177eedcc070f1bdbc0d454429cb7171d928a06d057dcabacf8

@@ -36,13 +36,16 @@ def cylinder(radius, bottom, top):
     return move(mesh, [0, 0, (bottom+top)/2])
 
 
-def clear(a, b, label):
-    intersection = trimesh.boolean.intersection([a, b], engine="manifold")
+def enclosed_volume(mesh):
     # Contact faces can have zero enclosed volume. Evaluate the signed
     # tetrahedral volumes directly without computing their centres of mass.
-    triangles = intersection.triangles
-    overlap = abs(np.einsum("ij,ij->", triangles[:, 0],
+    triangles = mesh.triangles
+    return abs(np.einsum("ij,ij->", triangles[:, 0],
                             np.cross(triangles[:, 1], triangles[:, 2]))) / 6
+
+
+def clear(a, b, label):
+    overlap = enclosed_volume(trimesh.boolean.intersection([a, b], engine="manifold"))
     assert overlap < 0.001, f"{label}: {overlap:.6f} mm3 interference"
 
 
@@ -50,7 +53,7 @@ def compare_printed_copy(packed, reference, offset):
     restored = move(packed, -np.array(offset))
     assert np.allclose(restored.bounds, reference.bounds, atol=0.001)
     for a, b in [(restored, reference), (reference, restored)]:
-        assert trimesh.boolean.difference([a, b], engine="manifold").volume < 0.001
+        assert enclosed_volume(trimesh.boolean.difference([a, b], engine="manifold")) < 0.001
 
 
 def verify_banded_cap(folder, base, ink):
@@ -260,7 +263,7 @@ def main():
     # Confirm an unbroken backing behind the full width of the blind pocket.
     backing = trimesh.creation.box(extents=[4.7, 0.75, 4.60])
     backing.apply_translation([0, -5.335, 86])
-    assert trimesh.boolean.difference([backing, body], engine="manifold").volume < 0.001
+    assert enclosed_volume(trimesh.boolean.difference([backing, body], engine="manifold")) < 0.001
 
     covers = sorted(PARTS.glob(PREFIX + "label_top_*"))
     assert len(covers) == 36
@@ -293,7 +296,7 @@ def main():
         # every single-colour face must span the screw and the entire relief.
         roof = cylinder(7.48, 100.4, 100.96)
         missing = trimesh.boolean.difference([roof, move(mono, [0, 0, 101.6], 180)], engine="manifold")
-        assert missing.volume < 0.001, folder.name + ' open palm face'
+        assert enclosed_volume(missing) < 0.001, folder.name + ' open palm face'
         clear(cap, move(insert, [0, 0, 0.40]), 'closed cap/insert clearance')
         # Measure all exported sockets across their polygon flats. Check
         # the straight seat at three heights and the wider lead-in below it.

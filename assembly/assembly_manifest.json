@@ -49,45 +49,103 @@
   "parts": {
     "body": {
       "key": "body",
+      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1",
       "name": "Handle, 3.5 mm shaft",
       "quantity": 1,
-      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-      "identity_source": "printed plate"
+      "index": 1,
+      "md5_6_alpha": "6e6v3i_1",
+      "short_url": "https://oom.lt/a/6e6v3i_1",
+      "short_label": "oom.lt/a/6e6v3i_1",
+      "links": {
+        "a": "https://oom.lt/a/6e6v3i_1",
+        "bip": "https://oom.lt/bip/physical_acid_toilet_cube_1",
+        "md5": "https://oom.lt/md5/a3e03f_1",
+        "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1"
     },
     "key": {
       "key": "key",
+      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_2",
       "name": "Slotted lock key",
       "quantity": 1,
-      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-      "identity_source": "printed plate"
+      "index": 2,
+      "md5_6_alpha": "6e6v3i_2",
+      "short_url": "https://oom.lt/a/6e6v3i_2",
+      "short_label": "oom.lt/a/6e6v3i_2",
+      "links": {
+        "a": "https://oom.lt/a/6e6v3i_2",
+        "bip": "https://oom.lt/bip/physical_acid_toilet_cube_2",
+        "md5": "https://oom.lt/md5/a3e03f_2",
+        "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_2",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_2"
     },
     "cradle": {
       "key": "cradle",
+      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_3",
       "name": "Side-loading cradle",
       "quantity": 1,
-      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-      "identity_source": "printed plate"
+      "index": 3,
+      "md5_6_alpha": "6e6v3i_3",
+      "short_url": "https://oom.lt/a/6e6v3i_3",
+      "short_label": "oom.lt/a/6e6v3i_3",
+      "links": {
+        "a": "https://oom.lt/a/6e6v3i_3",
+        "bip": "https://oom.lt/bip/physical_acid_toilet_cube_3",
+        "md5": "https://oom.lt/md5/a3e03f_3",
+        "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_3",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_3"
     },
     "lifter": {
       "key": "lifter",
+      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_4",
       "name": "Bearing lifter, 10.5 mm OD \u00d7 2.9 mm",
       "quantity": 1,
-      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-      "identity_source": "printed plate"
+      "index": 4,
+      "md5_6_alpha": "6e6v3i_4",
+      "short_url": "https://oom.lt/a/6e6v3i_4",
+      "short_label": "oom.lt/a/6e6v3i_4",
+      "links": {
+        "a": "https://oom.lt/a/6e6v3i_4",
+        "bip": "https://oom.lt/bip/physical_acid_toilet_cube_4",
+        "md5": "https://oom.lt/md5/a3e03f_4",
+        "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_4"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_4",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_4"
     },
     "insert": {
       "key": "insert",
+      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_5",
       "name": "Countersunk insert",
       "quantity": 1,
-      "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-      "identity_source": "printed plate"
+      "index": 5,
+      "md5_6_alpha": "6e6v3i_5",
+      "short_url": "https://oom.lt/a/6e6v3i_5",
+      "short_label": "oom.lt/a/6e6v3i_5",
+      "links": {
+        "a": "https://oom.lt/a/6e6v3i_5",
+        "bip": "https://oom.lt/bip/physical_acid_toilet_cube_5",
+        "md5": "https://oom.lt/md5/a3e03f_5",
+        "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_5"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_5",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_5"
     },
     "cap": {
       "key": "cap",
       "name": "T5 palm cap",
       "quantity": 1,
       "id": "tool_precision_screwdriver_version_3_label_top_torx_t5_size",
-      "identity_source": "printed plate"
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_label_top_torx_t5_size",
+      "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_label_top_torx_t5_size",
+      "md5_6_alpha": "9jlz5n",
+      "short_url": "https://oom.lt/a/9jlz5n"
     },
     "bit": {
       "key": "bit",
@@ -309,45 +367,103 @@
     "printed": [
       {
         "key": "body",
+        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1",
         "name": "Handle, 3.5 mm shaft",
         "quantity": 1,
-        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-        "identity_source": "printed plate"
+        "index": 1,
+        "md5_6_alpha": "6e6v3i_1",
+        "short_url": "https://oom.lt/a/6e6v3i_1",
+        "short_label": "oom.lt/a/6e6v3i_1",
+        "links": {
+          "a": "https://oom.lt/a/6e6v3i_1",
+          "bip": "https://oom.lt/bip/physical_acid_toilet_cube_1",
+          "md5": "https://oom.lt/md5/a3e03f_1",
+          "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1"
       },
       {
         "key": "key",
+        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_2",
         "name": "Slotted lock key",
         "quantity": 1,
-        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-        "identity_source": "printed plate"
+        "index": 2,
+        "md5_6_alpha": "6e6v3i_2",
+        "short_url": "https://oom.lt/a/6e6v3i_2",
+        "short_label": "oom.lt/a/6e6v3i_2",
+        "links": {
+          "a": "https://oom.lt/a/6e6v3i_2",
+          "bip": "https://oom.lt/bip/physical_acid_toilet_cube_2",
+          "md5": "https://oom.lt/md5/a3e03f_2",
+          "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_2",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_2"
       },
       {
         "key": "cradle",
+        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_3",
         "name": "Side-loading cradle",
         "quantity": 1,
-        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-        "identity_source": "printed plate"
+        "index": 3,
+        "md5_6_alpha": "6e6v3i_3",
+        "short_url": "https://oom.lt/a/6e6v3i_3",
+        "short_label": "oom.lt/a/6e6v3i_3",
+        "links": {
+          "a": "https://oom.lt/a/6e6v3i_3",
+          "bip": "https://oom.lt/bip/physical_acid_toilet_cube_3",
+          "md5": "https://oom.lt/md5/a3e03f_3",
+          "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_3",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_3"
       },
       {
         "key": "lifter",
+        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_4",
         "name": "Bearing lifter, 10.5 mm OD \u00d7 2.9 mm",
         "quantity": 1,
-        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-        "identity_source": "printed plate"
+        "index": 4,
+        "md5_6_alpha": "6e6v3i_4",
+        "short_url": "https://oom.lt/a/6e6v3i_4",
+        "short_label": "oom.lt/a/6e6v3i_4",
+        "links": {
+          "a": "https://oom.lt/a/6e6v3i_4",
+          "bip": "https://oom.lt/bip/physical_acid_toilet_cube_4",
+          "md5": "https://oom.lt/md5/a3e03f_4",
+          "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_4"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_4",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_4"
       },
       {
         "key": "insert",
+        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_5",
         "name": "Countersunk insert",
         "quantity": 1,
-        "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-        "identity_source": "printed plate"
+        "index": 5,
+        "md5_6_alpha": "6e6v3i_5",
+        "short_url": "https://oom.lt/a/6e6v3i_5",
+        "short_label": "oom.lt/a/6e6v3i_5",
+        "links": {
+          "a": "https://oom.lt/a/6e6v3i_5",
+          "bip": "https://oom.lt/bip/physical_acid_toilet_cube_5",
+          "md5": "https://oom.lt/md5/a3e03f_5",
+          "oomp": "https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main_5"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_5",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_5"
       },
       {
         "key": "cap",
         "name": "T5 palm cap",
         "quantity": 1,
         "id": "tool_precision_screwdriver_version_3_label_top_torx_t5_size",
-        "identity_source": "printed plate"
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_label_top_torx_t5_size",
+        "direct_url": "https://github.com/oomlout/oomlout_oobb_tool_precision_screwdriver_version_5/tree/main/parts/tool_precision_screwdriver_version_3_label_top_torx_t5_size",
+        "md5_6_alpha": "9jlz5n",
+        "short_url": "https://oom.lt/a/9jlz5n"
       }
     ],
     "hardware": [

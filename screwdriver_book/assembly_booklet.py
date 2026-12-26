@@ -156,7 +156,7 @@ def publish(**kwargs):
         pdf.setFont(mono_bold, style["font_code_pt"])
         pdf.drawString(start_code, baseline, part["md5_6_alpha"])
         end = start_code+pdfmetrics.stringWidth(part["md5_6_alpha"], mono_bold, style["font_code_pt"])
-        pdf.linkURL(part["short_url"], (x, baseline-1, end, baseline+style["font_code_pt"]), relative=0, thickness=0)
+        pdf.linkURL(part.get("direct_url",part["short_url"]), (x, baseline-1, end, baseline+style["font_code_pt"]), relative=0, thickness=0)
 
     def panel(index, slot):
         step = data["steps"][index]
@@ -201,6 +201,7 @@ def publish(**kwargs):
         pdf.setFillColor(ink)
         if kind == "cover":
             border(10*mm, 10*mm, page_w-20*mm, page_h-20*mm)
+            pdf.linkURL(book["project_url"],(18*mm,page_h-40*mm,242*mm,page_h-12*mm),thickness=0)
             logo(18*mm, page_h-39*mm, 22*mm, 22*mm)
             text(book["cover_title"], 48*mm, page_h-18*mm, 190*mm, 17*mm, 30, medium)
             text(book["cover_subtitle"], 49*mm, page_h-34*mm, 200*mm, 9*mm, 11, mono)

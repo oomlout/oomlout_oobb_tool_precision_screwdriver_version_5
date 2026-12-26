@@ -1,0 +1,16 @@
+# Handle body
+
+[Complete design and assembly](../) · Piece 1 · Plate 1
+
+[<img src="3dpr.png" width="320" alt="Handle body">](3dpr.png)
+
+[Printable STL](3dpr.stl) · [OpenSCAD source](3dpr.scad) · [Piece record](piece.yaml)
+
+The thumbnail shows the example build. Use the parent shaft size for this download. Short links need the separate OOMP redirect index.
+
+| Code | Short link |
+| --- | --- |
+| Alpha (6 characters) | [oom.lt/a/8nfpii_1](https://oom.lt/a/8nfpii_1) |
+| BIP39 (4 words) | [oom.lt/bip/tank_riot_provide_october_1](https://oom.lt/bip/tank_riot_provide_october_1) |
+| MD5 | [oom.lt/md5/ddb746_1](https://oom.lt/md5/ddb746_1) |
+| OOMP | [oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_5_mm_diameter_bit_main_1](https://oom.lt/oomp/tool_precision_screwdriver_version_3_precision_screwdriver_5_mm_diameter_bit_main_1) |

@@ -34,3 +34,6 @@
 /archive/v1-v2/parts/** -text -whitespace
 /archive/v1-v2/parts_source/** -text -whitespace
 *.3mf binary
+
+/assembly/*.csv text eol=lf
+/assembly/choose.html text eol=lf

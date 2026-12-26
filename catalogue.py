@@ -88,6 +88,9 @@ def page(part, source, destination, cfg):
         common = root / cfg["assembly_folder"] / "README.md"
         lines = ["# " + title, "", summary, ""]
         if not purchased:
+            from working_selection import SITE
+            lines += [f"[Choose both print files]({SITE}choose.html) · [Assembly guide]({SITE}assembly_instructions.html) · " +
+                      link("PDF", common.parent / "assembly_instructions.pdf"), ""]
             lines += ["![CAD preview](" + relative(source / "3dpr_presentation.png", destination) + ")", "", NOTICE, ""]
             if part.get("colour_bands"):
                 colours = dict.fromkeys(["teal", "black"] + [band["colour"] for band in part["colour_bands"]])
@@ -103,6 +106,10 @@ def page(part, source, destination, cfg):
                 lines += [link("Download the teal handle plate (3MF)", source / "3dpr_teal.3mf") + " · " +
                           link("Five-piece plate (STL)", source / "3dpr.stl"), "",
                           "Print the body in teal. The plate includes the slotted key, side-loading nut cradle, bearing lifter and countersunk insert."]
+                lines += ["", "### Individual pieces", ""]
+                for spec in part["printed_pieces"]:
+                    folder = source / f'part_{spec["index"]}'
+                    lines.append(f'{spec["index"]}. ' + link(spec["name"], folder) + " · " + link("STL", folder / "3dpr.stl"))
         lines += ["", link("Shared assembly guide", common) + " · " + link("Choose handles and caps", root / cfg["version_folder"] / "README.md"),
                   "", f'**OOMP ID**  \n`{part["id"]}`', "", link("Full part definition (YAML)", source / "working.yaml")]
         supplier_readme = root / "source_file" / part["id"] / "readme.md"
@@ -338,10 +345,10 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
         working_action.main(filter=part_filter)
     import render_parts
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
-    build_manual(root)
-    navigation(root)
     import working_3mf
     working_3mf.main(filter=part_filter, slice_profiles=slice_profiles)
+    build_manual(root)
+    navigation(root)
     return verify(root)
 
 def build_manual(root=ROOT):
@@ -397,6 +404,9 @@ def verify(root=ROOT):
     if cfg.get("version_folder"):
         version = root / cfg["version_folder"]
         pages.append(version / "README.md")
+        pages.append(root / "README_AI.md")
+        pages.extend((root / "parts").glob("*/README_AI.md"))
+        pages.extend((root / "parts").glob("*/part_*/README.md"))
         assembly = root / cfg["assembly_folder"]
         pages.append(assembly / "README.md")
         manual = json.loads((assembly / "assembly_manifest.json").read_text())
@@ -431,14 +441,14 @@ def verify(root=ROOT):
     print(json.dumps(result),flush=True)
     return result
 
-def cli():
+def cli(populate_default=False):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=['build','docs','render','verify'],nargs='?',default='build')
     parser.add_argument('--filter',default='')
     parser.add_argument('--workers',type=int,default=2,choices=[1,2,3,4])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
-    parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--populate',action='store_true',default=populate_default,help='Explicitly rerun the catalogue definition before building')
     parser.add_argument('--slice',action='store_true',help='Validate all delivered plates in Bambu Studio')
     a=parser.parse_args()
     if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate,a.slice)
