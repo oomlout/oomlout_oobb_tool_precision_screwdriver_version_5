@@ -6,3 +6,5 @@ def main(**kwargs):
                  populate=kwargs.get("run_oomp_populate", not kwargs.get("filter")))
 if __name__ == "__main__":
     cli(populate_default=True)
+    import working_showcase
+    working_showcase.main(render=True)

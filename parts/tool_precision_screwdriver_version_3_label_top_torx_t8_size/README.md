@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Torx T8 bearing cap
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 A closed, marked palm cap with a 17.07 mm seat for the 606 bearing. Fits every version 3 shaft diameter.
 
 [Choose both print files](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [Assembly guide](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [PDF](../../assembly/assembly_instructions.pdf)

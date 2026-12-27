@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Precision handle for a 2.5 mm bit shaft
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 A 91.5 mm handle with 10 and 13 mm spanner flats for long quarter-inch hex-shank bits.
 
 [Choose both print files](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [Assembly guide](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [PDF](../../assembly/assembly_instructions.pdf)

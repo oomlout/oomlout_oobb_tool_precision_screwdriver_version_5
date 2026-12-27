@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB precision screwdriver
 
+<!-- workshop:start -->
+Pair a handle with a bearing cap. Choose the handle by the bit shaft diameter and the cap by the marking you want on the palm end.
+
+[Example design](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/) · [Print project](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/working.3mf) · [Print layout](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/3dpr.stl) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a precision driver and interchangeable bits](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The 3.5 mm shaft handle is shown with the T5 cap, a fitted bit and spare bits on the bench. The handle and cap have separate print files.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the round shaft as well as the hex shank. Choose a cap that identifies the installed bit.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 A printable, bearing-capped handle for long quarter-inch hex bits. Choose the handle by the round shaft diameter and the cap by the drive marking. Each printable part includes STL and OpenSCAD files.
 
 [**Choose both print files**](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/choose.html) · [Open instructions](https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/assembly/assembly_instructions.html) · [Download PDF](assembly/assembly_instructions.pdf) · [Offline HTML](assembly/assembly_instructions.html)
