@@ -30,7 +30,7 @@ The rounded cap has a closed palm face with the size above the drive symbol. Its
 2. Assign the sheath, sleeve and insert colour to **main** and the lettering colour to **support**. Support contains the visible digits and drive symbol. Assign it an ordinary coloured filament.
 3. Keep the face down as supplied. The inlay occupies Z = 0â€“0.60 mm, or three layers with a 0.20 mm first layer and 0.20 mm subsequent layers. The bed finish becomes the palm face. For a one-colour engraved cover, print `3dpr.stl` on its own.
 
-[Example PH000 body](parts/tool_precision_screwdriver_version_2_label_top_phillips_000_size/3dpr_color_main.stl) Â· [Matching PH000 accent](parts/tool_precision_screwdriver_version_2_label_top_phillips_000_size/3dpr_color_support.stl)
+[Example PH000 body](parts/tool_precision_screwdriver_version_2_label_top_phillips_000_size/3dpr_color_main.stl) Â· [Matching PH000 accent](../../parts/tool_precision_screwdriver_version_3_label_top_phillips_000_size/3dpr_color_support.stl)
 
 ## Assemble from the bit toward the palm
 
