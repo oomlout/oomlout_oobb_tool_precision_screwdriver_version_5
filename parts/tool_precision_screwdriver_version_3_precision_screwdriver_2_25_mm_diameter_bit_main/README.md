@@ -2,6 +2,8 @@
 # Precision handle for a 2.25 mm bit shaft
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

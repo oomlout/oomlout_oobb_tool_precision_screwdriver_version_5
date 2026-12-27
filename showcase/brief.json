@@ -1,40 +1,6 @@
 {
   "home": "README.md",
-  "id": "tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main",
-  "example": "a precision driver and interchangeable bits",
-  "purpose": "Pair a handle with a bearing cap. Choose the handle by the bit shaft diameter and the cap by the marking you want on the palm end.",
-  "caption": "The 3.5 mm shaft handle is shown with the T5 cap, a fitted bit and spare bits on the bench. The handle and cap have separate print files.",
-  "check": "Measure the round shaft as well as the hex shank. Choose a cap that identifies the installed bit.",
-  "verify": "Check the handle bore or the cap marking against the chosen ID. Verify that the 606 bearing turns and the lock retains the bit.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/",
-      "Example design"
-    ],
-    [
-      "parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -47,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }

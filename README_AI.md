@@ -42,13 +42,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the handle bore or the cap marking against the chosen ID. Verify that the 606 bearing turns and the lock retains the bit.
+**Check the result** — Check the handle bore or the cap marking against the chosen ID. Verify that the 606 bearing turns and the lock retains the bit. Measure the round shaft as well as the hex shank. Choose a cap that identifies the installed bit.
 
 [Layout SCAD](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/3dpr.scad) · [Layout STL](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/3dpr.stl) · [Printer project](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/working.3mf) · [Plate assignments](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/plates.yaml) · [First of 5 indexed pieces](parts/tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Edit config/part_details/<id>/working.yaml for a printable design and working_oomp_populate.py for the representative build and its steps. The handle choice comes from round shaft diameter. Cap markings identify the drive independently. A combination does not establish the existence or fit of a particular bit.

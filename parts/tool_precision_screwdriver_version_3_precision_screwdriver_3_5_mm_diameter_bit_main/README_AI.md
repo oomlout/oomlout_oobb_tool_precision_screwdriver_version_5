@@ -42,7 +42,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the handle bore or the cap marking against the chosen ID. Verify that the 606 bearing turns and the lock retains the bit.
+**Check the result** — Check the handle bore or the cap marking against the chosen ID. Verify that the 606 bearing turns and the lock retains the bit. Measure the round shaft as well as the hex shank. Choose a cap that identifies the installed bit.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [First of 5 indexed pieces](part_1/)
 <!-- workshop:end -->
