@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_tool_precision_screwdriver_version_5/
   title: OOBB precision screwdriver
   featured: tool_precision_screwdriver_version_3_precision_screwdriver_3_5_mm_diameter_bit_main
   purpose: Pair a handle with a bearing cap. Choose the handle by the bit shaft diameter and the cap by the marking
